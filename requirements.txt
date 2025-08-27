@@ -1,0 +1,7 @@
+dash>=2.17
+dash-bootstrap-components>=1.6
+dash-drag-grid>=0.9.4
+plotly>=5.22
+pandas>=2.2
+numpy>=1.26
+kaleido>=0.2.1   # for PNG export via modebar

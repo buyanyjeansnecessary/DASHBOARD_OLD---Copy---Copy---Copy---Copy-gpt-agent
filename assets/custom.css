@@ -1,0 +1,61 @@
+:root{
+  --bg: #0b0b0c;
+  --panel: #121214;
+  --fg: #e7e7ea;
+  --grid: rgba(255,255,255,0.25);
+  --shadow: 0 6px 18px rgba(0,0,0,0.35);
+  --mono: PT Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+html, body { background: var(--bg) !important; }
+
+.panel-card { border-radius: 14px; overflow: hidden; background: var(--panel); box-shadow: var(--shadow); }
+.card-header { background: var(--panel); border-bottom: 1px solid rgba(255,255,255,0.06); }
+.card-title { color: var(--fg); margin: 0; font-family: var(--mono); font-size: 14px; letter-spacing: .2px; }
+
+.ctrl-bar { gap: 8px; margin-bottom: 8px; }
+.ctrl-wrap { display: inline-flex; align-items: center; }
+.ctrl-input, .ctrl-dd, .ctrl-date { min-width: 150px; font-family: var(--mono); font-size: 13px; color: var(--fg); }
+.ctrl-slider { min-width: 220px; }
+.ctrl-label { color: #a7a7ad; display: block; margin-bottom: 4px; font-size: 12px; }
+
+.graph-wrap { position: relative; }
+.export-row { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+
+.copy-btn{ background:#1f1f21; color:var(--fg); border:none; padding:6px 10px; border-radius:8px; }
+.hidden-textarea{ opacity:0; height:0; width:0; pointer-events:none; }
+
+.card-error{ color:#ff6b6b; margin-top:6px; }
+.card-empty{ color:#9ea0a6; margin-top:6px; }
+
+/* Tab styling to match dark theme */
+.tab {
+    background-color: var(--panel) !important;
+    color: var(--fg) !important;
+    border-color: rgba(255,255,255,0.1) !important;
+    font-family: var(--mono) !important;
+    font-size: 14px !important;
+    letter-spacing: 0.2px !important;
+}
+
+.tab--selected {
+    background-color: var(--bg) !important;
+    border-bottom-color: var(--teal) !important;
+    font-family: var(--mono) !important;
+    font-size: 14px !important;
+    letter-spacing: 0.2px !important;
+}
+
+/* Target Dash's specific tab classes */
+.dash-tab-label {
+    font-family: var(--mono) !important;
+    font-size: 14px !important;
+    letter-spacing: 0.2px !important;
+}
+
+/* Target the tab text specifically */
+.dash-tab-label span {
+    font-family: var(--mono) !important;
+    font-size: 14px !important;
+    letter-spacing: 0.2px !important;
+}

@@ -1,0 +1,1 @@
+# makes dashboards a package
